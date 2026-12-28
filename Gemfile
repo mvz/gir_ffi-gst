@@ -14,5 +14,5 @@ group :development do
   gem "rubocop-minitest", "~> 0.41.0"
   gem "rubocop-packaging", "~> 0.6.0"
   gem "rubocop-performance", "~> 1.26"
-  gem "simplecov", "~> 1.3.0"
+  gem "simplecov", "~> 1.3"
 end
